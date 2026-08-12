@@ -20,5 +20,5 @@ The text on this page will describe how to add games to DFendX. There are mainly
 
 **See also:**
 
-[Content of this help file](Index)<br>
+[Content of this help file](Home)<br>
 [Adding profiles with the profile wizard](ProfileWithWizard)

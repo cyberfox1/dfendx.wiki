@@ -63,7 +63,7 @@ If you have defined a profile for your game, starting the game is very easy: Dou
 
 **See also:**
 
-[Content of this help file](Index)<br>
+[Content of this help file](Home)<br>
 [Adding profiles with the profile wizard](ProfileWithWizard)<br>
 Internet link: [DFendX homepage](https://github.com/cyberfox1/dfendx/)<br>
 Internet link: [DOSBox homepage](http://www.dosbox.com/)<br>

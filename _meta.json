@@ -1231,16 +1231,6 @@
     "source": "HelpStatistics.html",
     "page": "HelpStatistics"
   },
-  "Index.md": {
-    "title": "Content of the DFendX help",
-    "keywords": [
-      "Content",
-      "Menu",
-      "Dialogs"
-    ],
-    "source": "Index.html",
-    "page": "Index"
-  },
   "Introduction.md": {
     "title": "Introduction to DFendX",
     "keywords": [
@@ -2328,6 +2318,6 @@
       "Dialogs"
     ],
     "source": "Index.html",
-    "page": "Index"
+    "page": "Home"
   }
 }

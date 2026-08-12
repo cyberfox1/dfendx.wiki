@@ -1,6 +1,6 @@
 ## Contents
 
-- [Contents](Index)
+- [Contents](Home)
 - [Introduction](Introduction)
 - [Whats New](WhatsNew)
 - [How to get games](HelpGetGames)
