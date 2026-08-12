@@ -1,0 +1,2333 @@
+{
+  "ChangeLog.md": {
+    "title": "Version history",
+    "keywords": [
+      "Change log",
+      "Version history"
+    ],
+    "source": "ChangeLog.html",
+    "page": "ChangeLog"
+  },
+  "ExtrasCheckProfiles.md": {
+    "title": "Check profiles for not existing files",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Check profiles for not existing files"
+    ],
+    "menu": [
+      "Extras",
+      "Check profiles for not existing files"
+    ],
+    "source": "ExtrasCheckProfiles.html",
+    "page": "ExtrasCheckProfiles"
+  },
+  "ExtrasCreateShortcuts.md": {
+    "title": "Create shortcuts",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Create shortcuts"
+    ],
+    "menu": [
+      "Extras",
+      "Create shortcuts for multiple games"
+    ],
+    "source": "ExtrasCreateShortcuts.html",
+    "page": "ExtrasCreateShortcuts"
+  },
+  "ExtrasEditCheatDB.md": {
+    "title": "Edit cheats data base",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Edit cheats data base"
+    ],
+    "menu": [
+      "Extras",
+      "Cheating",
+      "Edit cheats data base"
+    ],
+    "source": "ExtrasEditCheatDB.html",
+    "page": "ExtrasEditCheatDB"
+  },
+  "ExtrasEditMultipleProfiles.md": {
+    "title": "Edit multiple profiles",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Edit multiple profiles"
+    ],
+    "menu": [
+      "Extras",
+      "Edit multiple profiles"
+    ],
+    "source": "ExtrasEditMultipleProfiles.html",
+    "page": "ExtrasEditMultipleProfiles"
+  },
+  "ExtrasImagesCreateFromFolder.md": {
+    "title": "Create image file from folder content",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Create image file from folder content"
+    ],
+    "menu": [
+      "Extras",
+      "Image files",
+      "Create image file from folder content"
+    ],
+    "source": "ExtrasImagesCreateFromFolder.html",
+    "page": "ExtrasImagesCreateFromFolder"
+  },
+  "ExtrasImagesCreateFromProfile.md": {
+    "title": "Create image file based profile from normal profile",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Create image file based profile from normal profile"
+    ],
+    "menu": [
+      "Extras",
+      "Image files",
+      "Create image file based profile from normal profile"
+    ],
+    "source": "ExtrasImagesCreateFromProfile.html",
+    "page": "ExtrasImagesCreateFromProfile"
+  },
+  "ExtrasImagesCreateImage.md": {
+    "title": "Create image file",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Create image file"
+    ],
+    "menu": [
+      "Extras",
+      "Image files",
+      "Create image file"
+    ],
+    "source": "ExtrasImagesCreateImage.html",
+    "page": "ExtrasImagesCreateImage"
+  },
+  "ExtrasImagesCreateImageFromCD.md": {
+    "title": "Create ISO image from CD",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Create ISO image from CD"
+    ],
+    "menu": [
+      "Extras",
+      "Image files",
+      "Create ISO image from CD"
+    ],
+    "source": "ExtrasImagesCreateImageFromCD.html",
+    "page": "ExtrasImagesCreateImageFromCD"
+  },
+  "ExtrasImagesCreateImageFromFloppy.md": {
+    "title": "Create IMG image from floppy",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Create IMG image from floppy"
+    ],
+    "menu": [
+      "Extras",
+      "Image files",
+      "Create IMG image from floppy"
+    ],
+    "source": "ExtrasImagesCreateImageFromFloppy.html",
+    "page": "ExtrasImagesCreateImageFromFloppy"
+  },
+  "ExtrasImagesExtractToFolder.md": {
+    "title": "Extract image to folder",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Extract image to folder"
+    ],
+    "menu": [
+      "Extras",
+      "Image files",
+      "Extract image to folder"
+    ],
+    "source": "ExtrasImagesExtractToFolder.html",
+    "page": "ExtrasImagesExtractToFolder"
+  },
+  "ExtrasImagesWriteImageToFloppy.md": {
+    "title": "Write IMG to floppy",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Write IMG to floppy"
+    ],
+    "menu": [
+      "Extras",
+      "Image files",
+      "Write IMG to floppy"
+    ],
+    "source": "ExtrasImagesWriteImageToFloppy.html",
+    "page": "ExtrasImagesWriteImageToFloppy"
+  },
+  "ExtrasLanguageEditor.md": {
+    "title": "DFendX language editor",
+    "keywords": [
+      "Menu",
+      "DFendX language editor",
+      "Help"
+    ],
+    "menu": [
+      "Extras",
+      "Language editor",
+      "DFendX language editor"
+    ],
+    "source": "ExtrasLanguageEditor.html",
+    "page": "ExtrasLanguageEditor"
+  },
+  "ExtrasLanguageEditorDOSBox.md": {
+    "title": "DOSBox language editor",
+    "keywords": [
+      "Menu",
+      "DOSBox language editor",
+      "Help"
+    ],
+    "menu": [
+      "Extras",
+      "Language editor",
+      "DOSBox language editor"
+    ],
+    "source": "ExtrasLanguageEditorDOSBox.html",
+    "page": "ExtrasLanguageEditorDOSBox"
+  },
+  "ExtrasManageIcons.md": {
+    "title": "Manage icons",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Manage icons"
+    ],
+    "menu": [
+      "Extras",
+      "Manage icons"
+    ],
+    "source": "ExtrasManageIcons.html",
+    "page": "ExtrasManageIcons"
+  },
+  "ExtrasOpenGamesFolder.md": {
+    "title": "Open games folder",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Open games folder"
+    ],
+    "menu": [
+      "Extras",
+      "Open games folder"
+    ],
+    "source": "ExtrasOpenGamesFolder.html",
+    "page": "ExtrasOpenGamesFolder"
+  },
+  "ExtrasScanGamesFolder.md": {
+    "title": "Scan games folder for new games",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Scan games folder for new games"
+    ],
+    "menu": [
+      "Extras",
+      "Scan games folder for new games"
+    ],
+    "source": "ExtrasScanGamesFolder.html",
+    "page": "ExtrasScanGamesFolder"
+  },
+  "ExtrasSearchAddress.md": {
+    "title": "Search for address in saved game",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Search for address in saved game"
+    ],
+    "menu": [
+      "Extras",
+      "Cheating",
+      "Search for address in saved game"
+    ],
+    "source": "ExtrasSearchAddress.html",
+    "page": "ExtrasSearchAddress"
+  },
+  "ExtrasTemplates.md": {
+    "title": "Templates",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Templates"
+    ],
+    "menu": [
+      "Extras",
+      "Templates"
+    ],
+    "source": "ExtrasTemplates.html",
+    "page": "ExtrasTemplates"
+  },
+  "ExtrasTransferProfiles.md": {
+    "title": "Transfer profiles",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Transfer profiles"
+    ],
+    "menu": [
+      "Extras",
+      "Transfer profiles"
+    ],
+    "source": "ExtrasTransferProfiles.html",
+    "page": "ExtrasTransferProfiles"
+  },
+  "ExtrasUninstallMultipleGames.md": {
+    "title": "Uninstall multiple games",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "Uninstall multiple games"
+    ],
+    "menu": [
+      "Extras",
+      "Uninstall multiple games"
+    ],
+    "source": "ExtrasUninstallMultipleGames.html",
+    "page": "ExtrasUninstallMultipleGames"
+  },
+  "ExtrasViewHistory.md": {
+    "title": "View history",
+    "keywords": [
+      "Menu",
+      "Extras",
+      "View history"
+    ],
+    "menu": [
+      "Extras",
+      "View history"
+    ],
+    "source": "ExtrasViewHistory.html",
+    "page": "ExtrasViewHistory"
+  },
+  "FAQ.md": {
+    "title": "Frequently asked questions (FAQ)",
+    "keywords": [
+      "Frequently asked questions",
+      "FAQ"
+    ],
+    "source": "FAQ.html",
+    "page": "FAQ"
+  },
+  "FileExportBuildInstallers.md": {
+    "title": "Build installer for multiple games",
+    "keywords": [
+      "Menu",
+      "File",
+      "Export",
+      "Build installer for multiple games"
+    ],
+    "menu": [
+      "File",
+      "Export",
+      "Build installer for multiple games"
+    ],
+    "source": "FileExportBuildInstallers.html",
+    "page": "FileExportBuildInstallers"
+  },
+  "FileExportBuildZipPackages.md": {
+    "title": "Build archive file packages for multiple games",
+    "keywords": [
+      "Menu",
+      "File",
+      "Export",
+      "Build archive file packages for multiple games"
+    ],
+    "menu": [
+      "File",
+      "Export",
+      "Build archive file packages for multiple games"
+    ],
+    "source": "FileExportBuildZipPackages.html",
+    "page": "FileExportBuildZipPackages"
+  },
+  "FileExportConf.md": {
+    "title": "Create conf files",
+    "keywords": [
+      "Menu",
+      "File",
+      "Export",
+      "conf file"
+    ],
+    "menu": [
+      "File",
+      "Export",
+      "Create conf files"
+    ],
+    "source": "FileExportConf.html",
+    "page": "FileExportConf"
+  },
+  "FileExportInstaller.md": {
+    "title": "Create installer package",
+    "keywords": [
+      "Menu",
+      "File",
+      "Export",
+      "installer package"
+    ],
+    "menu": [
+      "File",
+      "Export",
+      "Create installer package"
+    ],
+    "source": "FileExportInstaller.html",
+    "page": "FileExportInstaller"
+  },
+  "FileExportList.md": {
+    "title": "Export gamelist",
+    "keywords": [
+      "Menu",
+      "File",
+      "Export",
+      "gamelist",
+      "Gamelist"
+    ],
+    "menu": [
+      "File",
+      "Export",
+      "Export gamelist"
+    ],
+    "source": "FileExportList.html",
+    "page": "FileExportList"
+  },
+  "FileExportPackageList.md": {
+    "title": "Package list creator",
+    "keywords": [
+      "Menu",
+      "File",
+      "Export",
+      "Create package list file"
+    ],
+    "menu": [
+      "File",
+      "Export",
+      "Create package list file"
+    ],
+    "source": "FileExportPackageList.html",
+    "page": "FileExportPackageList"
+  },
+  "FileExportProf.md": {
+    "title": "Create prof files",
+    "keywords": [
+      "Menu",
+      "File",
+      "Export",
+      "prof file"
+    ],
+    "menu": [
+      "File",
+      "Export",
+      "Create prof files"
+    ],
+    "source": "FileExportProf.html",
+    "page": "FileExportProf"
+  },
+  "FileExportZip.md": {
+    "title": "Create archive file",
+    "keywords": [
+      "Menu",
+      "File",
+      "Export",
+      "archive file"
+    ],
+    "menu": [
+      "File",
+      "Export",
+      "Create archive file"
+    ],
+    "source": "FileExportZip.html",
+    "page": "FileExportZip"
+  },
+  "FileImportConf.md": {
+    "title": "Import conf file",
+    "keywords": [
+      "Menu",
+      "File",
+      "Import",
+      "conf file"
+    ],
+    "menu": [
+      "File",
+      "Import",
+      "Import conf file"
+    ],
+    "source": "FileImportConf.html",
+    "page": "FileImportConf"
+  },
+  "FileImportFolder.md": {
+    "title": "Import folder",
+    "keywords": [
+      "Menu",
+      "File",
+      "Import",
+      "folder"
+    ],
+    "menu": [
+      "File",
+      "Import",
+      "Import folder"
+    ],
+    "source": "FileImportFolder.html",
+    "page": "FileImportFolder"
+  },
+  "FileImportPackage.md": {
+    "title": "Packages manager",
+    "keywords": [
+      "Menu",
+      "File",
+      "Import",
+      "Download packages"
+    ],
+    "menu": [
+      "File",
+      "Import",
+      "Download packages"
+    ],
+    "source": "FileImportPackage.html",
+    "page": "FileImportPackage"
+  },
+  "FileImportProf.md": {
+    "title": "Import prof file",
+    "keywords": [
+      "Menu",
+      "File",
+      "Import",
+      "prof file"
+    ],
+    "menu": [
+      "File",
+      "Import",
+      "Import prof file"
+    ],
+    "source": "FileImportProf.html",
+    "page": "FileImportProf"
+  },
+  "FileImportZip.md": {
+    "title": "Import archive file",
+    "keywords": [
+      "Menu",
+      "File",
+      "Import",
+      "archive file"
+    ],
+    "menu": [
+      "File",
+      "Import",
+      "Import archive file"
+    ],
+    "source": "FileImportZip.html",
+    "page": "FileImportZip"
+  },
+  "FileOptions.md": {
+    "title": "Program options",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options"
+    ],
+    "menu": [
+      "File",
+      "Program options"
+    ],
+    "source": "FileOptions.html",
+    "page": "FileOptions"
+  },
+  "FileOptionsAppearanceList.md": {
+    "title": "Program options | Games list",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Games list"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Games list"
+    ],
+    "source": "FileOptionsAppearanceList.html",
+    "page": "FileOptionsAppearanceList"
+  },
+  "FileOptionsAppearanceScreenshots.md": {
+    "title": "Program options | Media preview",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Media preview"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Media preview"
+    ],
+    "source": "FileOptionsAppearanceScreenshots.html",
+    "page": "FileOptionsAppearanceScreenshots"
+  },
+  "FileOptionsAppearanceTree.md": {
+    "title": "Program options | Tree structure",
+    "keywords": [
+      "Tree structure",
+      "Menu",
+      "File",
+      "Program options"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Tree structure"
+    ],
+    "source": "FileOptionsAppearanceTree.html",
+    "page": "FileOptionsAppearanceTree"
+  },
+  "FileOptionsAutomaticConfiguration.md": {
+    "title": "Program options | Automatic game configuration",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Automatic game configuration"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Automatic game configuration"
+    ],
+    "source": "FileOptionsAutomaticConfiguration.html",
+    "page": "FileOptionsAutomaticConfiguration"
+  },
+  "FileOptionsColumnsInTheGamesList.md": {
+    "title": "Program options | Columns in the games list",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Columns in the games list"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Columns in the games list"
+    ],
+    "source": "FileOptionsColumnsInTheGamesList.html",
+    "page": "FileOptionsColumnsInTheGamesList"
+  },
+  "FileOptionsCompressionSettings.md": {
+    "title": "Program options | Compression settings",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Compression settings"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Compression settings"
+    ],
+    "source": "FileOptionsCompressionSettings.html",
+    "page": "FileOptionsCompressionSettings"
+  },
+  "FileOptionsDataPrivacy.md": {
+    "title": "Program options | Data privacy",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Data privacy"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Data privacy"
+    ],
+    "source": "FileOptionsDataPrivacy.html",
+    "page": "FileOptionsDataPrivacy"
+  },
+  "FileOptionsDefaultValues.md": {
+    "title": "Program options | Default values",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Default values"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Default values"
+    ],
+    "source": "FileOptionsDefaultValues.html",
+    "page": "FileOptionsDefaultValues"
+  },
+  "FileOptionsDirectories.md": {
+    "title": "Program options | Directories",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Directories"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Directories"
+    ],
+    "source": "FileOptionsDirectories.html",
+    "page": "FileOptionsDirectories"
+  },
+  "FileOptionsDOSBox.md": {
+    "title": "Program options | DOSBox",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "DOSBox"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "DOSBox"
+    ],
+    "source": "FileOptionsDOSBox.html",
+    "page": "FileOptionsDOSBox"
+  },
+  "FileOptionsDOSBoxCVSFeatures.md": {
+    "title": "Program options | DOSBox CVS features",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "DOSBox CVS features"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "DOSBox CVS features"
+    ],
+    "source": "FileOptionsDOSBoxCVSFeatures.html",
+    "page": "FileOptionsDOSBoxCVSFeatures"
+  },
+  "FileOptionsDOSBoxGeneral.md": {
+    "title": "Program options | Global DOSBox settings",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Global DOSBox settings"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Global DOSBox settings"
+    ],
+    "source": "FileOptionsDOSBoxGeneral.html",
+    "page": "FileOptionsDOSBoxGeneral"
+  },
+  "FileOptionsFreeDOS.md": {
+    "title": "Program options | FreeDOS",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "FreeDOS"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "FreeDOS"
+    ],
+    "source": "FileOptionsFreeDOS.html",
+    "page": "FileOptionsFreeDOS"
+  },
+  "FileOptionsGamesListTranslations.md": {
+    "title": "Program options | Non English translations for the games list",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Language",
+      "Non English translations for the games list",
+      "Non English translations for genres and language names"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Language",
+      "Non English translations for the games list"
+    ],
+    "source": "FileOptionsGamesListTranslations.html",
+    "page": "FileOptionsGamesListTranslations"
+  },
+  "FileOptionsGeneral.md": {
+    "title": "Program options | General",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "General"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "General"
+    ],
+    "source": "FileOptionsGeneral.html",
+    "page": "FileOptionsGeneral"
+  },
+  "FileOptionsImageScaling.md": {
+    "title": "Program options | Image scaling",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Image scaling"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Image scaling"
+    ],
+    "source": "FileOptionsImageScaling.html",
+    "page": "FileOptionsImageScaling"
+  },
+  "FileOptionsLanguage.md": {
+    "title": "Program options | Language",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Language"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Language"
+    ],
+    "source": "FileOptionsLanguage.html",
+    "page": "FileOptionsLanguage"
+  },
+  "FileOptionsListInIconsMode.md": {
+    "title": "Program options | List in icons mode",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "List in icons mode"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "List in icons mode"
+    ],
+    "source": "FileOptionsListInIconsMode.html",
+    "page": "FileOptionsListInIconsMode"
+  },
+  "FileOptionsListInScreenshotMode.md": {
+    "title": "Program options | List in screenshot mode",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "List in screenshot mode"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "List in screenshot mode"
+    ],
+    "source": "FileOptionsListInScreenshotMode.html",
+    "page": "FileOptionsListInScreenshotMode"
+  },
+  "FileOptionsMediaViewers.md": {
+    "title": "Program options | Media viewers",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Media viewers"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Media viewers"
+    ],
+    "source": "FileOptionsMediaViewers.html",
+    "page": "FileOptionsMediaViewers"
+  },
+  "FileOptionsMenubar.md": {
+    "title": "Program options | Menubar",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Menubar"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Menubar"
+    ],
+    "source": "FileOptionsMenubar.html",
+    "page": "FileOptionsMenubar"
+  },
+  "FileOptionsOtherEmulators.md": {
+    "title": "Program options | Other emulators",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Other emulators"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Other emulators"
+    ],
+    "source": "FileOptionsOtherEmulators.html",
+    "page": "FileOptionsOtherEmulators"
+  },
+  "FileOptionsProfileEditor.md": {
+    "title": "Program options | Profile editor",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Profile editor"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Profile editor"
+    ],
+    "source": "FileOptionsProfileEditor.html",
+    "page": "FileOptionsProfileEditor"
+  },
+  "FileOptionsQBasic.md": {
+    "title": "Program options | QBasic",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "QBasic"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "QBasic"
+    ],
+    "source": "FileOptionsQBasic.html",
+    "page": "FileOptionsQBasic"
+  },
+  "FileOptionsResetProfiles.md": {
+    "title": "Program options | Service | Reset profiles to templates",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Service",
+      "Reset profiles to templates"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Service",
+      "Reset profiles to templates"
+    ],
+    "source": "FileOptionsResetProfiles.html",
+    "page": "FileOptionsResetProfiles"
+  },
+  "FileOptionsScummVM.md": {
+    "title": "Program options | ScummVM",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "ScummVM"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "ScummVM"
+    ],
+    "source": "FileOptionsScummVM.html",
+    "page": "FileOptionsScummVM"
+  },
+  "FileOptionsSearchForUpdates.md": {
+    "title": "Program options | Search for updates",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Search for updates"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Search for updates"
+    ],
+    "source": "FileOptionsSearchForUpdates.html",
+    "page": "FileOptionsSearchForUpdates"
+  },
+  "FileOptionsSecurity.md": {
+    "title": "Program options | Security",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Security"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Security"
+    ],
+    "source": "FileOptionsSecurity.html",
+    "page": "FileOptionsSecurity"
+  },
+  "FileOptionsService.md": {
+    "title": "Program options | Service",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Service"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Service"
+    ],
+    "source": "FileOptionsService.html",
+    "page": "FileOptionsService"
+  },
+  "FileOptionsTextEditor.md": {
+    "title": "Program options | Text editor",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Text editor"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Text editor"
+    ],
+    "source": "FileOptionsTextEditor.html",
+    "page": "FileOptionsTextEditor"
+  },
+  "FileOptionsToolbar.md": {
+    "title": "Program options | Toolbar",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Toolbar"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Toolbar"
+    ],
+    "source": "FileOptionsToolbar.html",
+    "page": "FileOptionsToolbar"
+  },
+  "FileOptionsUserInterface.md": {
+    "title": "Program options | User interface",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "User interface"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "User interface"
+    ],
+    "source": "FileOptionsUserInterface.html",
+    "page": "FileOptionsUserInterface"
+  },
+  "FileOptionsUserInterpreters.md": {
+    "title": "Program options | User-defined interpreters",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "User-defined interpreters"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "User-defined interpreters"
+    ],
+    "source": "FileOptionsUserInterpreters.html",
+    "page": "FileOptionsUserInterpreters"
+  },
+  "FileOptionsWaveEncoder.md": {
+    "title": "Program options | Wave encoder",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Wave encoder"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Wave encoder"
+    ],
+    "source": "FileOptionsWaveEncoder.html",
+    "page": "FileOptionsWaveEncoder"
+  },
+  "FileOptionsWindowsGames.md": {
+    "title": "Program options | Windows games",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Windows games"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Windows games"
+    ],
+    "source": "FileOptionsWindowsGames.html",
+    "page": "FileOptionsWindowsGames"
+  },
+  "FileOptionsWineSupport.md": {
+    "title": "Program options | Wine support",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Wine support"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Wine support"
+    ],
+    "source": "FileOptionsWineSupport.html",
+    "page": "FileOptionsWineSupport"
+  },
+  "FileOptionsZipPackers.md": {
+    "title": "Program options | Archiving programs",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "Archiving programs"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "Archiving programs"
+    ],
+    "source": "FileOptionsZipPackers.html",
+    "page": "FileOptionsZipPackers"
+  },
+  "FileQuit.md": {
+    "title": "Quit",
+    "keywords": [
+      "Menu",
+      "File",
+      "Quit"
+    ],
+    "menu": [
+      "File",
+      "Quit"
+    ],
+    "source": "FileQuit.html",
+    "page": "FileQuit"
+  },
+  "FirstRunWizard.md": {
+    "title": "First run wizard",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "First run wizard"
+    ],
+    "source": "FirstRunWizard.html",
+    "page": "FirstRunWizard"
+  },
+  "GPL3.md": {
+    "title": "DFendX license (GPL3)",
+    "keywords": [
+      "License",
+      "GPL"
+    ],
+    "source": "GPL3.html",
+    "page": "GPL3"
+  },
+  "HelpGetGames.md": {
+    "title": "How to get games",
+    "keywords": [
+      "Menu",
+      "Help",
+      "How to get games"
+    ],
+    "menu": [
+      "Help",
+      "How to get games"
+    ],
+    "source": "HelpGetGames.html",
+    "page": "HelpGetGames"
+  },
+  "HelpOldGames.md": {
+    "title": "Old games",
+    "keywords": [
+      "Menu",
+      "Help",
+      "Old games"
+    ],
+    "menu": [
+      "Help",
+      "Old games"
+    ],
+    "source": "HelpOldGames.html",
+    "page": "HelpOldGames"
+  },
+  "HelpOperationMode.md": {
+    "title": "Operation mode",
+    "keywords": [
+      "Menu",
+      "Help",
+      "Operation mode"
+    ],
+    "menu": [
+      "Help",
+      "Operation mode"
+    ],
+    "source": "HelpOperationMode.html",
+    "page": "HelpOperationMode"
+  },
+  "HelpStatistics.md": {
+    "title": "Statistics",
+    "keywords": [
+      "Menu",
+      "Help",
+      "Statistics"
+    ],
+    "menu": [
+      "Help",
+      "Statistics"
+    ],
+    "source": "HelpStatistics.html",
+    "page": "HelpStatistics"
+  },
+  "Index.md": {
+    "title": "Content of the DFendX help",
+    "keywords": [
+      "Content",
+      "Menu",
+      "Dialogs"
+    ],
+    "source": "Index.html",
+    "page": "Index"
+  },
+  "Introduction.md": {
+    "title": "Introduction to DFendX",
+    "keywords": [
+      "Introduction",
+      "DOSBox",
+      "DFendX",
+      "Directory structure"
+    ],
+    "source": "Introduction.html",
+    "page": "Introduction"
+  },
+  "Introduction2.md": {
+    "title": "Adding games to DFendX",
+    "keywords": [
+      "Introduction",
+      "DFendX",
+      "Adding games",
+      "games"
+    ],
+    "source": "Introduction2.html",
+    "page": "Introduction2"
+  },
+  "Menu.md": {
+    "title": "Content of the DFendX help",
+    "source": "Menu.html",
+    "page": "Menu"
+  },
+  "ProfileAdd.md": {
+    "title": "Add profile",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Add",
+      "Add profile"
+    ],
+    "menu": [
+      "Profile",
+      "Add"
+    ],
+    "source": "ProfileAdd.html",
+    "page": "ProfileAdd"
+  },
+  "ProfileAddFromMedia.md": {
+    "title": "Install from source media",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Install from source media"
+    ],
+    "menu": [
+      "Profile",
+      "Install from source media"
+    ],
+    "source": "ProfileAddFromMedia.html",
+    "page": "ProfileAddFromMedia"
+  },
+  "ProfileAddFromTemplate.md": {
+    "title": "Add from template",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Add from template"
+    ],
+    "menu": [
+      "Profile",
+      "Add from template"
+    ],
+    "source": "ProfileAddFromTemplate.html",
+    "page": "ProfileAddFromTemplate"
+  },
+  "ProfileAddScummVM.md": {
+    "title": "Add ScummVM profile",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Add ScummVM profile",
+      "ScummVM",
+      "Add"
+    ],
+    "menu": [
+      "Profile",
+      "Add ScummVM profile"
+    ],
+    "source": "ProfileAddScummVM.html",
+    "page": "ProfileAddScummVM"
+  },
+  "ProfileAddWindows.md": {
+    "title": "Add Windows game profile",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Add Windows game profile"
+    ],
+    "menu": [
+      "Profile",
+      "Add Windows game profile"
+    ],
+    "source": "ProfileAddWindows.html",
+    "page": "ProfileAddWindows"
+  },
+  "ProfileCheating.md": {
+    "title": "Change saved game",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Change saved game"
+    ],
+    "menu": [
+      "Profile",
+      "Change saved game"
+    ],
+    "source": "ProfileCheating.html",
+    "page": "ProfileCheating"
+  },
+  "ProfileCopy.md": {
+    "title": "Copy profile",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Copy",
+      "Copy profile"
+    ],
+    "menu": [
+      "Profile",
+      "Copy"
+    ],
+    "source": "ProfileCopy.html",
+    "page": "ProfileCopy"
+  },
+  "ProfileCreateShortCut.md": {
+    "title": "Create shortcut",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Create shortcut"
+    ],
+    "menu": [
+      "Profile",
+      "Create shortcut"
+    ],
+    "source": "ProfileCreateShortCut.html",
+    "page": "ProfileCreateShortCut"
+  },
+  "ProfileEdit.md": {
+    "title": "Edit profile",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit"
+    ],
+    "source": "ProfileEdit.html",
+    "page": "ProfileEdit"
+  },
+  "ProfileEditAdditionalChecksums.md": {
+    "title": "Profile editor | Additional checksums",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Additional checksums",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Additional checksums"
+    ],
+    "source": "ProfileEditAdditionalChecksums.html",
+    "page": "ProfileEditAdditionalChecksums"
+  },
+  "ProfileEditCPU.md": {
+    "title": "Profile editor | CPU",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "CPU",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "CPU"
+    ],
+    "source": "ProfileEditCPU.html",
+    "page": "ProfileEditCPU"
+  },
+  "ProfileEditDOSBox.md": {
+    "title": "Profile editor | DOSBox settings",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "DOSBox settings",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "DOSBox settings"
+    ],
+    "source": "ProfileEditDOSBox.html",
+    "page": "ProfileEditDOSBox"
+  },
+  "ProfileEditDOSEnvironment.md": {
+    "title": "Profile editor | DOS environment",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "DOS environment",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "DOS environment"
+    ],
+    "source": "ProfileEditDOSEnvironment.html",
+    "page": "ProfileEditDOSEnvironment"
+  },
+  "ProfileEditDrives.md": {
+    "title": "Profile editor | Drives",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Drives",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Drives"
+    ],
+    "source": "ProfileEditDrives.html",
+    "page": "ProfileEditDrives"
+  },
+  "ProfileEditGraphics.md": {
+    "title": "Profile editor | Graphics",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Graphics",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Graphics"
+    ],
+    "source": "ProfileEditGraphics.html",
+    "page": "ProfileEditGraphics"
+  },
+  "ProfileEditHardware.md": {
+    "title": "Profile editor | Hardware",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Hardware",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Hardware"
+    ],
+    "source": "ProfileEditHardware.html",
+    "page": "ProfileEditHardware"
+  },
+  "ProfileEditHelperPrograms.md": {
+    "title": "Profile editor | Helper programs",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Helper programs",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Helper programs"
+    ],
+    "source": "ProfileEditHelperPrograms.html",
+    "page": "ProfileEditHelperPrograms"
+  },
+  "ProfileEditJoystick.md": {
+    "title": "Profile editor | Joystick",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Joystick",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Joystick"
+    ],
+    "source": "ProfileEditJoystick.html",
+    "page": "ProfileEditJoystick"
+  },
+  "ProfileEditKeyboard.md": {
+    "title": "Profile editor | Keyboard",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Keyboard",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Keyboard"
+    ],
+    "source": "ProfileEditKeyboard.html",
+    "page": "ProfileEditKeyboard"
+  },
+  "ProfileEditKeyboardList.md": {
+    "title": "Profile editor | Keyboard",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Keyboard",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Keyboard"
+    ],
+    "source": "ProfileEditKeyboardList.html",
+    "page": "ProfileEditKeyboardList"
+  },
+  "ProfileEditMemory.md": {
+    "title": "Profile editor | Memory",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Memory",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Memory"
+    ],
+    "source": "ProfileEditMemory.html",
+    "page": "ProfileEditMemory"
+  },
+  "ProfileEditMouse.md": {
+    "title": "Profile editor | Mouse",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Mouse",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Mouse"
+    ],
+    "source": "ProfileEditMouse.html",
+    "page": "ProfileEditMouse"
+  },
+  "ProfileEditNetwork.md": {
+    "title": "Profile editor | Network",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Network",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Network"
+    ],
+    "source": "ProfileEditNetwork.html",
+    "page": "ProfileEditNetwork"
+  },
+  "ProfileEditPrinter.md": {
+    "title": "Profile editor | Printer",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Printer",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Printer"
+    ],
+    "source": "ProfileEditPrinter.html",
+    "page": "ProfileEditPrinter"
+  },
+  "ProfileEditProfile.md": {
+    "title": "Profile editor | Profile",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Profile"
+    ],
+    "source": "ProfileEditProfile.html",
+    "page": "ProfileEditProfile"
+  },
+  "ProfileEditProgramDirectories.md": {
+    "title": "Profile editor | Directories",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Directories",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Directories"
+    ],
+    "source": "ProfileEditProgramDirectories.html",
+    "page": "ProfileEditProgramDirectories"
+  },
+  "ProfileEditProgramInformation.md": {
+    "title": "Profile editor | Program information",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Program information",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Program information"
+    ],
+    "source": "ProfileEditProgramInformation.html",
+    "page": "ProfileEditProgramInformation"
+  },
+  "ProfileEditScummVM.md": {
+    "title": "Profile editor | ScummVM settings",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "ScummVM settings",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "ScummVM settings"
+    ],
+    "source": "ProfileEditScummVM.html",
+    "page": "ProfileEditScummVM"
+  },
+  "ProfileEditScummVMGame.md": {
+    "title": "Profile editor | ScummVM settings | Game specific settings",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "ScummVM settings",
+      "Game specific settings",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "ScummVM settings",
+      "Game specific settings"
+    ],
+    "source": "ProfileEditScummVMGame.html",
+    "page": "ProfileEditScummVMGame"
+  },
+  "ProfileEditSerialPorts.md": {
+    "title": "Profile editor | Serial ports",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Serial ports",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Serial ports"
+    ],
+    "source": "ProfileEditSerialPorts.html",
+    "page": "ProfileEditSerialPorts"
+  },
+  "ProfileEditSound.md": {
+    "title": "Profile editor | Sound",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Sound",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Sound"
+    ],
+    "source": "ProfileEditSound.html",
+    "page": "ProfileEditSound"
+  },
+  "ProfileEditSoundGUS.md": {
+    "title": "Profile editor | GUS",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "GUS",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "GUS"
+    ],
+    "source": "ProfileEditSoundGUS.html",
+    "page": "ProfileEditSoundGUS"
+  },
+  "ProfileEditSoundInnova.md": {
+    "title": "Profile editor | Innovation SSI-2001",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Innovation SSI-2001",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Innovation SSI-2001"
+    ],
+    "source": "ProfileEditSoundInnova.html",
+    "page": "ProfileEditSoundInnova"
+  },
+  "ProfileEditSoundMIDI.md": {
+    "title": "Profile editor | MIDI",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "MIDI",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "MIDI"
+    ],
+    "source": "ProfileEditSoundMIDI.html",
+    "page": "ProfileEditSoundMIDI"
+  },
+  "ProfileEditSoundSoundBlaster.md": {
+    "title": "Profile editor | SoundBlaster",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "SoundBlaster",
+      "Edit profile",
+      "Sound"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "SoundBlaster"
+    ],
+    "source": "ProfileEditSoundSoundBlaster.html",
+    "page": "ProfileEditSoundSoundBlaster"
+  },
+  "ProfileEditSoundVolume.md": {
+    "title": "Profile editor | Volume",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Volume",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Volume"
+    ],
+    "source": "ProfileEditSoundVolume.html",
+    "page": "ProfileEditSoundVolume"
+  },
+  "ProfileEditStarting.md": {
+    "title": "Profile editor | Starting",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Starting",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Starting"
+    ],
+    "source": "ProfileEditStarting.html",
+    "page": "ProfileEditStarting"
+  },
+  "ProfileInternetAddress.md": {
+    "title": "Internet address",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Internet address"
+    ],
+    "menu": [
+      "Profile",
+      "Internet address"
+    ],
+    "source": "ProfileInternetAddress.html",
+    "page": "ProfileInternetAddress"
+  },
+  "ProfileMakeInstallerPackage.md": {
+    "title": "Make installer package",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Make installer package"
+    ],
+    "menu": [
+      "Profile",
+      "Make installer package"
+    ],
+    "source": "ProfileMakeInstallerPackage.html",
+    "page": "ProfileMakeInstallerPackage"
+  },
+  "ProfileMakeZipPackage.md": {
+    "title": "Make archive file package",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Make archive file package"
+    ],
+    "menu": [
+      "Profile",
+      "Make archive file package"
+    ],
+    "source": "ProfileMakeZipPackage.html",
+    "page": "ProfileMakeZipPackage"
+  },
+  "ProfileMarkAsFavorite.md": {
+    "title": "Mark as favorite",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Mark as favorite"
+    ],
+    "menu": [
+      "Profile",
+      "Mark as favorite"
+    ],
+    "source": "ProfileMarkAsFavorite.html",
+    "page": "ProfileMarkAsFavorite"
+  },
+  "ProfileOpenCaptureFolder.md": {
+    "title": "Open capture folder",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Open capture folder"
+    ],
+    "menu": [
+      "Profile",
+      "Open capture folder"
+    ],
+    "source": "ProfileOpenCaptureFolder.html",
+    "page": "ProfileOpenCaptureFolder"
+  },
+  "ProfileOpenDataFolder.md": {
+    "title": "Open data folder",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Open data folder"
+    ],
+    "menu": [
+      "Profile",
+      "Open data folder"
+    ],
+    "source": "ProfileOpenDataFolder.html",
+    "page": "ProfileOpenDataFolder"
+  },
+  "ProfileOpenFileInDataFolder.md": {
+    "title": "Open file in data folder",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Open file in data folder"
+    ],
+    "menu": [
+      "Profile",
+      "Open file in data folder"
+    ],
+    "source": "ProfileOpenFileInDataFolder.html",
+    "page": "ProfileOpenFileInDataFolder"
+  },
+  "ProfileOpenProgramFolder.md": {
+    "title": "Open program folder",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Open program folder"
+    ],
+    "menu": [
+      "Profile",
+      "Open program folder"
+    ],
+    "source": "ProfileOpenProgramFolder.html",
+    "page": "ProfileOpenProgramFolder"
+  },
+  "ProfileSearchGame.md": {
+    "title": "Search game",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Search game"
+    ],
+    "menu": [
+      "Profile",
+      "Search game"
+    ],
+    "source": "ProfileSearchGame.html",
+    "page": "ProfileSearchGame"
+  },
+  "ProfileUninstall.md": {
+    "title": "Uninstall profile",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Uninstall",
+      "Uninstall profile"
+    ],
+    "menu": [
+      "Profile",
+      "Uninstall"
+    ],
+    "source": "ProfileUninstall.html",
+    "page": "ProfileUninstall"
+  },
+  "ProfileViewDOSBoxConfFile.md": {
+    "title": "View DOSBox conf file",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "View DOSBox conf file"
+    ],
+    "menu": [
+      "Profile",
+      "View DOSBox conf file"
+    ],
+    "source": "ProfileViewDOSBoxConfFile.html",
+    "page": "ProfileViewDOSBoxConfFile"
+  },
+  "ProfileViewScummVMIniFile.md": {
+    "title": "View ScummVM ini file",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "View ScummVM ini file"
+    ],
+    "menu": [
+      "Profile",
+      "View ScummVM ini file"
+    ],
+    "source": "ProfileViewScummVMIniFile.html",
+    "page": "ProfileViewScummVMIniFile"
+  },
+  "ProfileWithWizard.md": {
+    "title": "Add with wizard",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Add with wizard"
+    ],
+    "menu": [
+      "Profile",
+      "Add with wizard"
+    ],
+    "source": "ProfileWithWizard.html",
+    "page": "ProfileWithWizard"
+  },
+  "RunDOSBox.md": {
+    "title": "Run DOSBox",
+    "keywords": [
+      "Menu",
+      "Run",
+      "Run DOSBox"
+    ],
+    "menu": [
+      "Run",
+      "Run DOSBox"
+    ],
+    "source": "RunDOSBox.html",
+    "page": "RunDOSBox"
+  },
+  "RunDOSBoxConfig.md": {
+    "title": "Open DOSBox configuration file",
+    "keywords": [
+      "Menu",
+      "Run",
+      "Open DOSBox configuration file"
+    ],
+    "menu": [
+      "Run",
+      "Open DOSBox configuration file"
+    ],
+    "source": "RunDOSBoxConfig.html",
+    "page": "RunDOSBoxConfig"
+  },
+  "RunDOSBoxKeymapper.md": {
+    "title": "Run DOSBox keymapper",
+    "keywords": [
+      "Menu",
+      "Run",
+      "Run DOSBox keymapper"
+    ],
+    "menu": [
+      "Run",
+      "Run DOSBox keymapper"
+    ],
+    "source": "RunDOSBoxKeymapper.html",
+    "page": "RunDOSBoxKeymapper"
+  },
+  "RunDOSBoxOutputTest.md": {
+    "title": "DOSBox output methods test",
+    "keywords": [
+      "Menu",
+      "Run",
+      "DOSBox output methods test"
+    ],
+    "menu": [
+      "Run",
+      "DOSBox output methods test"
+    ],
+    "source": "RunDOSBoxOutputTest.html",
+    "page": "RunDOSBoxOutputTest"
+  },
+  "RunProgram.md": {
+    "title": "Run program",
+    "keywords": [
+      "Menu",
+      "Run",
+      "Run program"
+    ],
+    "menu": [
+      "Run",
+      "Run program"
+    ],
+    "source": "RunProgram.html",
+    "page": "RunProgram"
+  },
+  "RunScummVM.md": {
+    "title": "Run ScummVM",
+    "keywords": [
+      "Menu",
+      "Run",
+      "Run ScummVM"
+    ],
+    "menu": [
+      "Run",
+      "Run ScummVM"
+    ],
+    "source": "RunScummVM.html",
+    "page": "RunScummVM"
+  },
+  "RunScummVMConfig.md": {
+    "title": "Open ScummVM configuration file",
+    "keywords": [
+      "Menu",
+      "Run",
+      "Open ScummVM configuration file"
+    ],
+    "menu": [
+      "Run",
+      "Open ScummVM configuration file"
+    ],
+    "source": "RunScummVMConfig.html",
+    "page": "RunScummVMConfig"
+  },
+  "RunSetup.md": {
+    "title": "Run setup",
+    "keywords": [
+      "Menu",
+      "Run",
+      "Run setup"
+    ],
+    "menu": [
+      "Run",
+      "Run setup"
+    ],
+    "source": "RunSetup.html",
+    "page": "RunSetup"
+  },
+  "ViewModes.md": {
+    "title": "View modes",
+    "keywords": [
+      "Menu",
+      "View",
+      "List (no icons)",
+      "List",
+      "Report (no icons)",
+      "Report",
+      "Small icons",
+      "Icons",
+      "Screenshots"
+    ],
+    "menu": [
+      "View",
+      "List (no icons) / List / Report (no icons) / Report / Small icons / Icons / Screenshots"
+    ],
+    "source": "ViewModes.html",
+    "page": "ViewModes"
+  },
+  "ViewQuickStarter.md": {
+    "title": "Quick starter window",
+    "keywords": [
+      "Menu",
+      "View",
+      "Quick starter window",
+      "Show quick starter window"
+    ],
+    "menu": [
+      "View",
+      "Show quick starter window"
+    ],
+    "source": "ViewQuickStarter.html",
+    "page": "ViewQuickStarter"
+  },
+  "ViewShowInfocolumns.md": {
+    "title": "Show infocolumns in games list",
+    "keywords": [
+      "Menu",
+      "View",
+      "Show infocolumns in games list"
+    ],
+    "menu": [
+      "View",
+      "Show infocolumns in games list"
+    ],
+    "source": "ViewShowInfocolumns.html",
+    "page": "ViewShowInfocolumns"
+  },
+  "ViewShowMenubar.md": {
+    "title": "Show menubar",
+    "keywords": [
+      "Menu",
+      "View",
+      "Show menubar"
+    ],
+    "menu": [
+      "View",
+      "Show menubar"
+    ],
+    "source": "ViewShowMenubar.html",
+    "page": "ViewShowMenubar"
+  },
+  "ViewShowScreenshots.md": {
+    "title": "Show screenshots and sound files",
+    "keywords": [
+      "Menu",
+      "View",
+      "Show screenshots and sound files"
+    ],
+    "menu": [
+      "View",
+      "Show screenshots and sound files"
+    ],
+    "source": "ViewShowScreenshots.html",
+    "page": "ViewShowScreenshots"
+  },
+  "ViewShowSearchbox.md": {
+    "title": "Show searchbox",
+    "keywords": [
+      "Menu",
+      "View",
+      "Show searchbox"
+    ],
+    "menu": [
+      "View",
+      "Show searchbox"
+    ],
+    "source": "ViewShowSearchbox.html",
+    "page": "ViewShowSearchbox"
+  },
+  "ViewShowToolbar.md": {
+    "title": "Show toolbar",
+    "keywords": [
+      "Menu",
+      "View",
+      "Show toolbar"
+    ],
+    "menu": [
+      "View",
+      "Show toolbar"
+    ],
+    "source": "ViewShowToolbar.html",
+    "page": "ViewShowToolbar"
+  },
+  "ViewShowTooltips.md": {
+    "title": "Show tooltips in games list",
+    "keywords": [
+      "Menu",
+      "View",
+      "Show tooltips in games list",
+      "Show tooltops in games list"
+    ],
+    "menu": [
+      "View",
+      "Show tooltips in games list"
+    ],
+    "source": "ViewShowTooltips.html",
+    "page": "ViewShowTooltips"
+  },
+  "ViewShowTree.md": {
+    "title": "Show groups tree",
+    "keywords": [
+      "Menu",
+      "View",
+      "Show groups tree"
+    ],
+    "menu": [
+      "View",
+      "Show groups tree"
+    ],
+    "source": "ViewShowTree.html",
+    "page": "ViewShowTree"
+  },
+  "WhatsNew.md": {
+    "title": "What's New (DFendX)",
+    "keywords": [
+      "What's New",
+      "DFendX",
+      "DOSBox-X",
+      "DOSBox Staging",
+      "eXoDOS",
+      "Pixel shader",
+      "Autoplay"
+    ],
+    "source": "WhatsNew.html",
+    "page": "WhatsNew"
+  },
+  "Home.md": {
+    "title": "Content of the DFendX help",
+    "keywords": [
+      "Content",
+      "Menu",
+      "Dialogs"
+    ],
+    "source": "Index.html",
+    "page": "Index"
+  }
+}
