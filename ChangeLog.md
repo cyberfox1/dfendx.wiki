@@ -1,3 +1,5 @@
+*(This page is no longer maintained and kept only for history's sake. Refer to [CHANGES](https://github.com/cyberfox1/dfendx/blob/main/CHANGES) for the up to date change log.)*
+
 # Version history
 
 [Version 1.4.4 (07/30/2015)](#ver144)<br>
