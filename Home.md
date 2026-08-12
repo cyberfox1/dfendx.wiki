@@ -1,6 +1,6 @@
 Content of this page: [Introduction](#Introduction) [Main menu](#Menu) [Dialogs](#Dialogs) [Additional information](#More) [Internet links](#Internet)
 
-# Welcome to the DFendX wiki
+# Welcome to the DFendX Wiki
 
 *(This wiki was converted from the original D-Fend Reloaded help manual. Many sections are out of date.)*
 
