@@ -2,7 +2,7 @@
 
 - [Contents](Home)
 - [Introduction](Introduction)
-- [Whats New](WhatsNew)
+- [What's New (DFendX)](WhatsNew)
 - [How to get games](HelpGetGames)
 - [How to add games](Introduction2)
 - **Menu**
@@ -53,6 +53,7 @@
         - [QBasic](FileOptionsQBasic)
         - [User-defined interpreters](FileOptionsUserInterpreters)
         - [ScummVM](FileOptionsScummVM)
+        - [eXoDOS](FileOptionsExoDOS)
         - [Other emulators](FileOptionsOtherEmulators)
         - [Wave encoder](FileOptionsWaveEncoder)
         - [Archiving programs](FileOptionsZipPackers)
@@ -199,6 +200,7 @@
       - [QBasic](FileOptionsQBasic)
       - [User-defined interpreters](FileOptionsUserInterpreters)
       - [ScummVM](FileOptionsScummVM)
+      - [eXoDOS](FileOptionsExoDOS)
       - [Other emulators](FileOptionsOtherEmulators)
       - [Wave encoder](FileOptionsWaveEncoder)
       - [Archiving programs](FileOptionsZipPackers)

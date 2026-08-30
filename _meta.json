@@ -966,6 +966,22 @@
     "source": "FileOptionsScummVM.html",
     "page": "FileOptionsScummVM"
   },
+  "FileOptionsExoDOS.md": {
+    "title": "Program options | eXoDOS",
+    "keywords": [
+      "Menu",
+      "File",
+      "Program options",
+      "eXoDOS"
+    ],
+    "menu": [
+      "File",
+      "Program options",
+      "eXoDOS"
+    ],
+    "source": "FileOptionsExoDOS.html",
+    "page": "FileOptionsExoDOS"
+  },
   "FileOptionsSearchForUpdates.md": {
     "title": "Program options | Search for updates",
     "keywords": [

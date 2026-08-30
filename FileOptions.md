@@ -51,6 +51,7 @@ The mode can be changed by the "Mode" dropdown list at the bottom of the program
   - [QBasic](FileOptionsQBasic)
   - [User-defined interpreters](FileOptionsUserInterpreters) **(*)**
   - [ScummVM](FileOptionsScummVM)
+  - [eXoDOS](FileOptionsExoDOS)
   - [Other emulators](FileOptionsOtherEmulators) **(*)**
   - [Wave encoder](FileOptionsWaveEncoder)
   - [Archiving programs](FileOptionsZipPackers) **(*)**

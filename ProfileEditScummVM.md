@@ -19,7 +19,7 @@ In this directory you can store additionally game data files. (Please see the Sc
 - **Additional ScummVM command line parameters**<br>
 The parameters entered here are passed additionally to ScummVM when starting the game.
 - **Custom settings**<br>
-The lines entered in this edit field are added to the DOSBox configuration file when running DOSBox. You can overwrite all other settings by writing something in this box. Also settings perhaps offered by some newer DOSBox versions can be used by writing the configuration lines to this field.
+The lines entered in this edit field are added to the ScummVM configuration file when running ScummVM. You can overwrite all other settings by writing something in this box. Also settings offered by newer ScummVM versions can be used by writing the configuration lines to this field.
 
 **See also:**
 
