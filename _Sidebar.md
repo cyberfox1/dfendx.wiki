@@ -102,6 +102,7 @@
         - [CPU](ProfileEditCPU)
         - [Memory](ProfileEditMemory)
         - [Graphics](ProfileEditGraphics)
+        - [Image Quality](ProfileEditImageQuality)
         - [Glide](ProfileEditGlide)
         - [Keyboard](ProfileEditKeyboard)
           - [Liste of possible keyboard layout and codepage combinations](ProfileEditKeyboardList)

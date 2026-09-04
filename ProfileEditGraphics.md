@@ -67,3 +67,4 @@ From this dropdown box you can select the anti-aliasing level for 3D games.<br><
 **See also:**
 
 [Profile editor dialog](ProfileEdit)
+[Image Quality](ProfileEditImageQuality)

@@ -11,6 +11,15 @@ DOSBox emulates a virtual 3-button mouse. For most games this works very well bu
 - **Swap mouse buttons** **(*)**<br>
 By activating this option you can swap the left and the right mouse button inside DOSBox.
 
+The following options are only shown when the profile uses a current DOSBox Staging installation:
+
+- **DOS mouse model**<br>
+Selects the emulated DOS mouse (`2 button mouse`, `3 button mouse`, `wheel mouse`). If **Force 2-button mouse mode** is checked, this is locked to `2 button mouse`.
+- **Move threshold**<br>
+Minimum movement Staging should report (values `1` to `9`).
+- **Driver options**<br>
+Optional Staging mouse-driver flags: **Immediate**, **Modern** and **No granularity**.
+
 The two options marked with **(*)** are implemented by using the FreeDOS mouse driver. This means FreeDOS must be available to use this options. You can configurate the path to FreeDOS on the [FreeDOS](FileOptionsFreeDOS) page of the [program options](FileOptions) dialog. If the information texts below the two options are displayed in gray, FreeDOS is available. Otherwise the texts will be displayed in red.
 
 **See also:**

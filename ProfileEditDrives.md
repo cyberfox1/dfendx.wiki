@@ -11,6 +11,13 @@ If this option is activated, DFendX will also mount all not explicitely mounted 
 - **Disable mounting of drives after DOSBox start**<br>
 If this secure mode is activated, you (or any program inside DOSBox) will not be able to mount any further drives as soon as DOSBox is started. Whis this option activated you can be sure even a virus will not be able to damage any data you have not explicitely mounted in this dialog.
 
+The **Hard disk options** and **Floppy options** boxes are only enabled when the profile uses a current DOSBox Staging installation:
+
+- **Speed**<br>
+Emulated disk speed (`maximum`, `fast`, `medium`, `slow`) for hard disk and floppy separately.
+- **Noise**<br>
+Emulated disk noise (`off`, `seek-only`, `on`) for hard disk and floppy separately.
+
 ## The "Edit drive" dialog
 
 From this dialog you can choose the type of drive DOSBox should emulate and configurate it. From the "**Type**" dropdown box you can select on of the following drive types:
