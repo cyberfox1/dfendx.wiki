@@ -2,29 +2,21 @@
 
 On this page you can setup extra image-processing options. The controls are only enabled when the profile uses a current DOSBox Staging installation.
 
-- **Deinterlacing**
-  Selects how Staging deinterlaces the image.
+- **Deinterlacing**<br>Selects how Staging deinterlaces the image.
 
-- **Dedithering**
-  Turns Staging dedithering on or off.
+- **Dedithering**<br>Turns Staging dedithering on or off.
 
-- **CRT colour profile**
-  Selects the CRT colour profile Staging should emulate.
+- **CRT colour profile**<br>Selects the CRT colour profile Staging should emulate.
 
-- **Colour space**
-  Selects the output colour space.
+- **Colour space**<br>Selects the output colour space.
 
-- **Integer scaling**
-  Selects integer scaling.
+- **Integer scaling**<br>Selects integer scaling.
 
-- **Enable image adjustments**
-  When this is checked, Staging image adjustments are written. Brightness, contrast, saturation and colour temperature stay disabled until this is on.
+- **Enable image adjustments**<br>When this is checked, Staging image adjustments are written. Brightness, contrast, saturation and colour temperature stay disabled until this is on.
 
-- **Brightness**, **Contrast**, **Saturation**
-  Numeric adjustment values used when image adjustments are enabled.
+- **Brightness**, **Contrast**, **Saturation**<br>Numeric adjustment values used when image adjustments are enabled.
 
-- **Colour temperature**
-  Colour temperature used when image adjustments are enabled.
+- **Colour temperature**<br>Colour temperature used when image adjustments are enabled.
 
 **See also:**
 
