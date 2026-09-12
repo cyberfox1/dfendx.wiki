@@ -18,6 +18,20 @@ The following options are only shown when the profile uses a current DOSBox Stag
 
 - **Driver options**<br>Optional Staging mouse-driver flags: **Immediate**, **Modern** and **No granularity**.
 
+- **Activate PS/2 mouse**<br>Turns on the PS/2 mouse. The other PS/2 controls on this page stay disabled until this is checked.
+
+- **Enable CTMOUSE**<br>When this is on together with **Activate PS/2 mouse**, DFendX mounts `Bin` and runs `ctmouse /P /Y` from autoexec. `/P` forces PS/2; `/Y` is two-button mode.
+
+- **PS/2 mouse model**<br>Selects the emulated PS/2 device.
+
+- **Report rate**<br>How often the PS/2 mouse sends movement packets.
+
+- **VMware mouse**<br>Enables the VMware absolute mouse.
+
+- **VirtualBox mouse**<br>Enables the VirtualBox mouse.
+
+- **BIOS PS/2 mouse services**<br>Turns on BIOS pointing-device services (INT 15h C2) for the PS/2 mouse.
+
 The two options marked with **(*)** are implemented by using the FreeDOS mouse driver. This means FreeDOS must be available to use this options. You can configurate the path to FreeDOS on the [FreeDOS](FileOptionsFreeDOS) page of the [program options](FileOptions) dialog. If the information texts below the two options are displayed in gray, FreeDOS is available. Otherwise the texts will be displayed in red.
 
 **See also:**

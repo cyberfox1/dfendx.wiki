@@ -21,6 +21,7 @@ Because the profile editor is used to configurate DOSBox, ScummVM and Windows ga
   - [Memory](ProfileEditMemory) (D)
   - [Graphics](ProfileEditGraphics) (D, S)
   - [Image Quality](ProfileEditImageQuality) (D)
+  - [Video](ProfileEditVideo) (D)
   - [Glide](ProfileEditGlide) (D)
   - [Keyboard](ProfileEditKeyboard) (D)
   - [Mouse](ProfileEditMouse) (D)

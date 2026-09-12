@@ -1826,6 +1826,24 @@
     "source": "ProfileEditSoundMIDI.html",
     "page": "ProfileEditSoundMIDI"
   },
+  "ProfileEditVideo.md": {
+    "title": "Profile editor | Video",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Video",
+      "ReelMagic",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Video"
+    ],
+    "source": "ProfileEditVideo.html",
+    "page": "ProfileEditVideo"
+  },
   "ProfileEditSoundSoundBlaster.md": {
     "title": "Profile editor | SoundBlaster",
     "keywords": [

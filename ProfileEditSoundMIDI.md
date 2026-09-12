@@ -14,6 +14,14 @@ On this page you can setup the virtual MIDI device emulated by DOSBox. Unless yo
 
 - **MT32 settings**<br>Shown when the MIDI device is mt32 or soundcanvas. **Model** selects the emulated MT-32 or Sound Canvas hardware. **Mode**, **Time** and **Level** set the MT-32 reverb and are disabled for Sound Canvas.
 
+- **FluidSynth Settings**<br>Shown when the MIDI device is a soundfont. **Chorus**, **Reverb**, **Filter** and **Driver** configure FluidSynth.
+
+- **MIDI Port**<br>MPU-401 base port.
+
+- **MIDI IRQ**<br>MPU-401 interrupt.
+
+- **Sample Rate**<br>MIDI sample rate.
+
 **See also:**
 
 [Profile editor dialog](ProfileEdit)

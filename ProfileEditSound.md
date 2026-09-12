@@ -14,6 +14,30 @@ On this page you can configurate the sound settings for DOSBox or ScummVM.
 
 - **Activate Disney Sounds Source**<br>By checking this option you can activate the Disney Sounds Source support.
 
+- **PC speaker mode**<br>Selects how the PC speaker is emulated (impulse, discrete or none).
+
+- **LPT DAC**<br>Selects the parallel-port DAC device, including Disney.
+
+- **PC speaker filter** and **LPT DAC filter**<br>Filter modes for the PC speaker and LPT DAC.
+
+- **Swap stereo**<br>Swaps the left and right mixer channels.
+
+- **Sample accurate**<br>Uses sample-accurate mixing.
+
+- **DC bias correction**<br>Removes DC bias from the mixer output.
+
+- **Compressor**<br>Mixer compressor.
+
+- **Crossfeed**<br>Mixer crossfeed.
+
+- **Reverb**<br>Mixer reverb.
+
+- **Chorus**<br>Mixer chorus.
+
+- **Activate PS/1 audio**<br>Turns on IBM PS/1 audio emulation.
+
+- **PS/1 sample rate**<br>Sample rate for PS/1 audio.
+
 ## For ScummVM profiles
 
 - **Music volume**, **Speech volume** and **SFX volume**<br>These boxes set the music, speech and sound-effect levels (0 to 255).

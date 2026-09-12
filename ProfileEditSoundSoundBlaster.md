@@ -13,6 +13,18 @@ On this page you can setup the virtual SoundBlaster card. The settings on this p
 | sbpro2 | SoundBlaster Pro ver. 2.0 | 8 | yes |
 | sb16 | SoundBlaster 16 | 16 | yes |
 
+- **Use mixer**<br>Turns the Sound Blaster mixer on or off.
+
+- **Activate CMS**<br>Turns Creative Music System / Game Blaster emulation on or off.
+
+- **Activate Goldplay**<br>Enables Goldplay DMA playback emulation.
+
+- **Filter**<br>Sound Blaster output filter.
+
+- **Filter always on**<br>Keeps the filter applied even when the game does not request it.
+
+- **Warmup**<br>Sound Blaster warmup time.
+
 **See also:**
 
 [Profile editor dialog](ProfileEdit)
