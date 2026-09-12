@@ -14,8 +14,6 @@ On this page you can configurate the sound settings for DOSBox or ScummVM.
 
 - **Activate Disney Sounds Source**<br>By checking this option you can activate the Disney Sounds Source support.
 
-- **PC speaker mode**<br>Selects how the PC speaker is emulated (impulse, discrete or none).
-
 - **LPT DAC**<br>Selects the parallel-port DAC device, including Disney.
 
 - **PC speaker filter** and **LPT DAC filter**<br>Filter modes for the PC speaker and LPT DAC.

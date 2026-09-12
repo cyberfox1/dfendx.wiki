@@ -20,7 +20,7 @@ The following options are only shown when the profile uses a current DOSBox Stag
 
 - **Activate PS/2 mouse**<br>Turns on the PS/2 mouse. The other PS/2 controls on this page stay disabled until this is checked.
 
-- **Enable CTMOUSE**<br>When this is on together with **Activate PS/2 mouse**, DFendX mounts `Bin` and runs `ctmouse /P /Y` from autoexec. `/P` forces PS/2; `/Y` is two-button mode.
+- **Enable CTMOUSE**<br>When this is on together with **Activate PS/2 mouse**, DFendX mounts `Bin` and runs CuteMouse from autoexec.
 
 - **PS/2 mouse model**<br>Selects the emulated PS/2 device.
 
