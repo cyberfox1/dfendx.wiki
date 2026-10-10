@@ -36,6 +36,8 @@ On this page you can configurate the sound settings for DOSBox or ScummVM.
 
 - **PS/1 sample rate**<br>Sample rate for PS/1 audio.
 
+- **Activate WSS**<br>Turns on Windows Sound System (CS4231) emulation. This option is only shown when the profile uses a DOSBox-X installation. When it is checked, DFendX writes a `[wss]` section with `wss=true` and the DOSBox-X defaults (`wssbase=530`, `wssmixer=true`, `irq=7`, `dma=3`).
+
 ## For ScummVM profiles
 
 - **Music volume**, **Speech volume** and **SFX volume**<br>These boxes set the music, speech and sound-effect levels (0 to 255).

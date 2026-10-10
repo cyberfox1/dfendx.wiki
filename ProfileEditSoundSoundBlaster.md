@@ -12,6 +12,9 @@ On this page you can setup the virtual SoundBlaster card. The settings on this p
 | sbpro1 | SoundBlaster Pro ver. 1.0 | 8 | yes |
 | sbpro2 | SoundBlaster Pro ver. 2.0 | 8 | yes |
 | sb16 | SoundBlaster 16 | 16 | yes |
+| awe32 | Sound Blaster AWE32 | 16 | yes |
+
+The type list depends on the DOSBox installation selected for the profile. DOSBox-X also offers extra types such as `sb16vibra`, `pas`, `pasplus` and `pas16`.
 
 - **Use mixer**<br>Turns the Sound Blaster mixer on or off.
 
