@@ -36,7 +36,7 @@ From this dialog you can choose the type of drive DOSBox should emulate and conf
 
 - **Zip file**<br>By selecting this option you can mount a zip file as a drive in DOSBox without using the DOSBox PhysFS support (which is not available in all DOSBox versions). DFendX will extract the content of the zip file to the given folder, mount this folder as a drive in DOSBox, run DOSBox, waits for DOSBox to terminate and then optionally repack to folder content to the zip file.
 
-The option marked with **(*)** is only available if the corresponding DOSBox CVS feature is enabled on the [DOSBox CVS features](FileOptionsDOSBoxCVSFeatures) page of the [program options](FileOptionsDOSBox) dialog. The official DOSBox 0.73 build delivered with DFendX does not support this mount type and does not support the secure mode.
+The option marked with **(*)** is only available if the corresponding DOSBox Advanced Features is enabled on the [DOSBox Advanced Features](FileOptionsDOSBoxCVSFeatures) page of the [program options](FileOptionsDOSBox) dialog. The official DOSBox 0.73 build delivered with DFendX does not support this mount type and does not support the secure mode.
 
 Via the "**Drive letter**" dropdown box you can choose which drive letter DOSBox should use for the mounted folder or image. When mounting a floppy or hard disk image you can also choose a number from 0 to 3 instead of a drive letter. Choosing one of this numbers will connect to image to the internal floppy / hard disk controller instead of connecting it to a drive letter. By doing this the drive will also stay available when booting a custom operation system inside DOSBox.
 

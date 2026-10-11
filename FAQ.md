@@ -48,7 +48,7 @@ Yes, DFendX supports the following CSV build features:
 - Printer emulation
 - Some more things (new render types, new graphic cards, new MIDI device) can be activated by adding new default values.
 
-To activate the GUI for this settings, open the [program options](FileOptions) dialog, switch it to advanced more and activate the settings you want to see in the "[DOSBox CVS features](FileOptionsDOSBoxCVSFeatures)" category.
+To activate the GUI for this settings, open the [program options](FileOptions) dialog, switch it to advanced more and activate the settings you want to see in the "[DOSBox Advanced Features](FileOptionsDOSBoxCVSFeatures)" category.
 
 All other special functions of the custom builds are not supported directly at the moment. But you can tell DFendX to write custom strings in the DOSBox conf file: All you have to do is writing the lines you want to have in the conf file in the "Custom settings" edit field in the "DOSBox settings" category (or in the edit field in the "Custom settings" sheet if you use the classic profile editor).
 

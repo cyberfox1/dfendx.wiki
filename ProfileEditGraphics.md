@@ -20,7 +20,7 @@ On this page you can setup the virtual graphic card DOSBox or ScummVM should emu
 
 - **Pixel shader**<br>From this dropdown box you can select the pixel shader program to use. The pixel shader programs offered in this box are `fx` files in the `Shaders` subdirectory of the directory of the chosen DOSBox installation.****
 
-- **Settings for VGA class machines**<br>This box is shown when VGA chipset settings are enabled on the [DOSBox CVS features](FileOptionsDOSBoxCVSFeatures) page. **VideoRAM (in KB)** sets the video memory size for VGA-class machines. **VGA chipset** is disabled; the chip type is selected with **Video card**.
+- **Settings for VGA class machines**<br>This box is shown when VGA chipset settings are enabled on the [DOSBox Advanced Features](FileOptionsDOSBoxCVSFeatures) page. **VideoRAM (in KB)** sets the video memory size for VGA-class machines. **VGA chipset** is disabled; the chip type is selected with **Video card**.
 
 - **Scale**<br>From this dropdown box you can select the scale algorithm to use when displaying a game in a higher resolution than the game uses. The best scaling mode depends on the game you want to use. In general modes at the top of the list tend to be faster and modes at the bottom tend to produce smoother images.
 
@@ -32,7 +32,7 @@ On this page you can setup the virtual graphic card DOSBox or ScummVM should emu
 
 - **Refresh Rate**<br>This dropdown box is only shown when the profile uses a current DOSBox Staging installation. It selects the DOS refresh-rate handling Staging should use together with Presentation Mode.
 
-The settings marked with **(*)** are only visible if the corresponding DOSBox CVS features are enabled on the [DOSBox CVS features](FileOptionsDOSBoxCVSFeatures) page of the [program options](FileOptionsDOSBox) dialog. The official DOSBox 0.72 build delivered with DFendX does not support these special settings.
+The settings marked with **(*)** are only visible if the corresponding DOSBox Advanced Features are enabled on the [DOSBox Advanced Features](FileOptionsDOSBoxCVSFeatures) page of the [program options](FileOptionsDOSBox) dialog. The official DOSBox 0.72 build delivered with DFendX does not support these special settings.
 
 ## For ScummVM profiles
 

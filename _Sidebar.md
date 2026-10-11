@@ -48,7 +48,7 @@
       - **External programs**
         - [DOSBox](FileOptionsDOSBox)
           - [Global DOSBox settings](FileOptionsDOSBoxGeneral)
-          - [DOSBox CVS features](FileOptionsDOSBoxCVSFeatures)
+          - [DOSBox Advanced Features](FileOptionsDOSBoxCVSFeatures)
         - [FreeDOS](FileOptionsFreeDOS)
         - [QBasic](FileOptionsQBasic)
         - [User-defined interpreters](FileOptionsUserInterpreters)
@@ -197,7 +197,7 @@
     - **External programs**
       - [DOSBox](FileOptionsDOSBox)
         - [Global DOSBox settings](FileOptionsDOSBoxGeneral)
-        - [DOSBox CVS features](FileOptionsDOSBoxCVSFeatures)
+        - [DOSBox Advanced Features](FileOptionsDOSBoxCVSFeatures)
       - [FreeDOS](FileOptionsFreeDOS)
       - [QBasic](FileOptionsQBasic)
       - [User-defined interpreters](FileOptionsUserInterpreters)

@@ -45,7 +45,7 @@ The mode can be changed by the "Mode" dropdown list at the bottom of the program
   - [DOSBox](FileOptionsDOSBox)
 
     - [Global DOSBox settings](FileOptionsDOSBoxGeneral) **(*)**
-    - [DOSBox CVS features](FileOptionsDOSBoxCVSFeatures) **(*)**
+    - [DOSBox Advanced Features](FileOptionsDOSBoxCVSFeatures) **(*)**
 
   - [FreeDOS](FileOptionsFreeDOS)
   - [QBasic](FileOptionsQBasic)

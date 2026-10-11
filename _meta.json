@@ -706,17 +706,17 @@
     "page": "FileOptionsDOSBox"
   },
   "FileOptionsDOSBoxCVSFeatures.md": {
-    "title": "Program options | DOSBox CVS features",
+    "title": "Program options | DOSBox Advanced Features",
     "keywords": [
       "Menu",
       "File",
       "Program options",
-      "DOSBox CVS features"
+      "DOSBox Advanced Features"
     ],
     "menu": [
       "File",
       "Program options",
-      "DOSBox CVS features"
+      "DOSBox Advanced Features"
     ],
     "source": "FileOptionsDOSBoxCVSFeatures.html",
     "page": "FileOptionsDOSBoxCVSFeatures"

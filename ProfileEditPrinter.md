@@ -2,7 +2,7 @@
 
 On this page you can setup the printer emulation inside DOSBox.
 
-This page will only be visible if the printer emulation support is enabled on the [DOSBox CVS features](FileOptionsDOSBoxCVSFeatures) page of the [program options](FileOptionsDOSBox) dialog. The official DOSBox 0.72 build delivered with DFendX does not support the emulation of a printer.
+This page will only be visible if the printer emulation support is enabled on the [DOSBox Advanced Features](FileOptionsDOSBoxCVSFeatures) page of the [program options](FileOptionsDOSBox) dialog. The official DOSBox 0.72 build delivered with DFendX does not support the emulation of a printer.
 
 - **Enable printer emulation**<br>
 Changing this option will activate or deactivate the whole printer emulation inside DOSBox. If this option is turned off, all other options on this page will take no effect.

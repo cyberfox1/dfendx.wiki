@@ -19,7 +19,7 @@ In this box you can enter the amount of cycles DOSBox will decrease the total nu
 - **CPU type **(*)****<br>
 From this dropdown box you can choose the CPU type DOSBox should emulate.
 
-The option marked with **(*)** is only visible if the corresponding DOSBox CVS features is enabled on the [DOSBox CVS features](FileOptionsDOSBoxCVSFeatures) page of the [program options](FileOptionsDOSBox) dialog. The official DOSBox 0.72 build delivered with DFendX does not support is special setting.
+The option marked with **(*)** is only visible if the corresponding DOSBox Advanced Features is enabled on the [DOSBox Advanced Features](FileOptionsDOSBoxCVSFeatures) page of the [program options](FileOptionsDOSBox) dialog. The official DOSBox 0.72 build delivered with DFendX does not support is special setting.
 
 **See also:**
 
