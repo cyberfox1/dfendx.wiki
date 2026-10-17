@@ -44,7 +44,7 @@ If this option is activated, the DOSBox console will not automatically close on 
 In this dropdown box you can select the videodriver SDL should use. SDL is the system-backend of DOSBox.<br>
 (Default value for this option: "DirectX")
 - **Enable HTTP Internals API**<br>
-Turns on DOSBox Staging's HTTP REST API for this installation. When enabled, Staging listens on `http://127.0.0.1:8086` and can read and write guest RAM, CPU registers and DOS internals. This checkbox is only enabled for DOSBox Staging 0.83 or later; it is disabled for all other DOSBox kinds and older Staging versions.<br>
+Turns on the HTTP REST API for this installation. When enabled, it listens on `http://127.0.0.1:8086` and can read and write guest RAM, CPU registers and DOS internals.<br>
 (Default value for this option: off)
 - **Custom settings**<br>
 The lines entered in this edit field are added to the DOSBox configuration file when running DOSBox. You can overwrite all other settings by writing something in this box. Also settings perhaps offered by some newer DOSBox versions can be used by writing the configuration lines to this field.

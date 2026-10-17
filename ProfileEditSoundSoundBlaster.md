@@ -14,7 +14,7 @@ On this page you can setup the virtual SoundBlaster card. The settings on this p
 | sb16 | SoundBlaster 16 | 16 | yes |
 | awe32 | Sound Blaster AWE32 | 16 | yes |
 
-The type list depends on the DOSBox installation selected for the profile. DOSBox-X also offers extra types such as `sb16vibra`, `pas`, `pasplus` and `pas16`.
+The type list depends on the DOSBox installation selected for the profile. Extra types can include `sb16vibra`, `pas`, `pasplus` and `pas16`.
 
 - **Use mixer**<br>Turns the Sound Blaster mixer on or off.
 
@@ -27,6 +27,10 @@ The type list depends on the DOSBox installation selected for the profile. DOSBo
 - **Filter always on**<br>Keeps the filter applied even when the game does not request it.
 
 - **Warmup**<br>Sound Blaster warmup time.
+
+- **Memory size (KB)**<br>Emulated AWE32 sample RAM. Shown when the Sound Blaster type is AWE32.
+
+- **ROM file**<br>Path of the AWE32 GM ROM dump. Shown when the Sound Blaster type is AWE32.
 
 **See also:**
 

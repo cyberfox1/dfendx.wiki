@@ -18,6 +18,8 @@ To use the Gravis Ultra Sound support inside DOSBox you will need some external 
 
 - **Master gain (dB)**<br>GUS master volume.
 
+- **Use mixer**<br>Turns the GUS mixer on or off.
+
 **See also:**
 
 [Profile editor dialog](ProfileEdit)

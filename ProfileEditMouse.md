@@ -10,13 +10,11 @@ On this page you can setup the virtual mouse DOSBox should emulate.
 
 - **Swap mouse buttons** **(*)**<br>By activating this option you can swap the left and the right mouse button inside DOSBox.
 
-The following options are only shown when the profile uses a current DOSBox Staging installation:
-
 - **DOS mouse model**<br>Selects the emulated DOS mouse. If **Force 2-button mouse mode** is checked, this is locked to 2-button.
 
-- **Move threshold**<br>Minimum movement Staging should report.
+- **Move threshold**<br>Minimum movement to report.
 
-- **Driver options**<br>Optional Staging mouse-driver flags: **Immediate**, **Modern** and **No granularity**.
+- **Driver options**<br>Optional mouse-driver flags: **Immediate**, **Modern** and **No granularity**.
 
 - **Activate PS/2 mouse**<br>Turns on the PS/2 mouse. The other PS/2 controls on this page stay disabled until this is checked.
 

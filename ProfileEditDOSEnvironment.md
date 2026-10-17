@@ -6,6 +6,8 @@ On this page you can configurate the DOS environment DOSBox will offer to the ga
 
 - **Long filename (LFN)**<br>It controls long filename support in the guest (`[dos] lfn=`). **auto** (the default) turns LFN on when the reported DOS version is at least 7.0. **true** and **false** force it on or off. **autostart** leaves LFN as it was at startup so the built-in `VER` command does not turn it on or off when the reported DOS version changes.
 
+- **Enable UTF8 file names**<br>Turns UTF-8 file name support on or off.
+
 - **Use 4DOS as command line interpreter** **(*)**<br>If this option is activated, 4DOS will be used as the command line interpreter instead of the default DOSBox command line interpreter.
 
 - **Environment variables**<br>In this list you can specify the environment variables DOSBox should use. In most cases there if no need to configurate any special environment variables.
