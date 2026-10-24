@@ -837,17 +837,18 @@
     "page": "FileOptionsListInIconsMode"
   },
   "FileOptionsListInScreenshotMode.md": {
-    "title": "Program options | List in screenshot mode",
+    "title": "Program options | List in images mode",
     "keywords": [
       "Menu",
       "File",
       "Program options",
-      "List in screenshot mode"
+      "List in images mode",
+      "Cover Images"
     ],
     "menu": [
       "File",
       "Program options",
-      "List in screenshot mode"
+      "List in images mode"
     ],
     "source": "FileOptionsListInScreenshotMode.html",
     "page": "FileOptionsListInScreenshotMode"

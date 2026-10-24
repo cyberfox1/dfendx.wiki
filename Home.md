@@ -67,6 +67,7 @@ A short overview of new DFendX features (DOSBox-X / Staging, eXoDOS, pixel shade
 - [Small icons](ViewModes)
 - [Icons](ViewModes)
 - [Screenshots](ViewModes)
+- [Cover Images](ViewModes)
 - [Show quick starter window](ViewQuickStarter)
 
 ### Run

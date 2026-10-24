@@ -29,7 +29,7 @@ The mode can be changed by the "Mode" dropdown list at the bottom of the program
   - [Games list](FileOptionsAppearanceList) **(*)** - [Tree structure](FileOptionsAppearanceTree) **(*)**
 
     - [Columns in the games list](FileOptionsColumnsInTheGamesList) **(*)**
-    - [List in screenshot mode](FileOptionsListInScreenshotMode) **(*)**
+    - [List in images mode](FileOptionsListInScreenshotMode) **(*)**
     - [List in icons mode](FileOptionsListInIconsMode) **(*)**
 
   - [Media preview](FileOptionsAppearanceScreenshots) **(*)**

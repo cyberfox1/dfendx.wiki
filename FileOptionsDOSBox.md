@@ -46,6 +46,9 @@ In this dropdown box you can select the videodriver SDL should use. SDL is the s
 - **Enable HTTP Internals API**<br>
 Turns on the HTTP REST API for this installation. When enabled, it listens on `http://127.0.0.1:8086` and can read and write guest RAM, CPU registers and DOS internals.<br>
 (Default value for this option: off)
+- **Enable Monitor Port**<br>
+Opens a localhost console that can reconfigure the running machine. When enabled, it listens on port 4444.<br>
+(Default value for this option: off)
 - **Custom settings**<br>
 The lines entered in this edit field are added to the DOSBox configuration file when running DOSBox. You can overwrite all other settings by writing something in this box. Also settings perhaps offered by some newer DOSBox versions can be used by writing the configuration lines to this field.
 

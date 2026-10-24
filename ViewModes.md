@@ -1,6 +1,6 @@
 # View modes
 
-Via the seven following items of the view menu you can set up the appearance of the games list:
+Via the following items of the view menu you can set up the appearance of the games list:
 
 - **List (no icons):**<br>
 Will show only the names of the profiles. The profiles are ordered in columns.
@@ -15,8 +15,10 @@ Will show only the names and the icons of the profiles. The profiles are ordered
 - **Icons:**<br>
 Will show larger icons for each profile. The icons are ordered in rows.
 - **Screenshots:**<br>
-Will use screenshots from the profile capture folders instead of the icons to show in the games list. The screenshots are ordered in rows. (See also page "[List in screenshot mode](FileOptionsListInScreenshotMode)" in the [program options](FileOptions) dialog.)
+Will use the profile title image in the games list. The images are ordered in rows as landscape tiles. (See also page "[List in images mode](FileOptionsListInScreenshotMode)" in the [program options](FileOptions) dialog.)
+- **Cover Images:**<br>
+Will use the profile cover image in the games list. The images are ordered in rows as portrait tiles. If no cover image is set, DFendX chooses one from the profile's screenshots and extras. (See also page "[List in images mode](FileOptionsListInScreenshotMode)" in the [program options](FileOptions) dialog.)
 
 **Hint:**
 
-You can choose the screenshot to show in screenshot view mode via the context menu of the screenshot previewer at the bottom of the program window.
+You can choose the title image for Screenshots view and the cover image for Cover Images view from the context menu of the screenshot and extras previewer at the bottom of the program window (**Set as title image** / **Set as cover image**).
