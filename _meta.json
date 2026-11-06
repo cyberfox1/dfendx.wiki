@@ -657,22 +657,6 @@
     "source": "FileOptionsDataPrivacy.html",
     "page": "FileOptionsDataPrivacy"
   },
-  "FileOptionsDefaultValues.md": {
-    "title": "Program options | Default values",
-    "keywords": [
-      "Menu",
-      "File",
-      "Program options",
-      "Default values"
-    ],
-    "menu": [
-      "File",
-      "Program options",
-      "Default values"
-    ],
-    "source": "FileOptionsDefaultValues.html",
-    "page": "FileOptionsDefaultValues"
-  },
   "FileOptionsDirectories.md": {
     "title": "Program options | Directories",
     "keywords": [

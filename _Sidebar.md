@@ -43,7 +43,6 @@
         - [Media preview](FileOptionsAppearanceScreenshots)
         - [Image scaling](FileOptionsImageScaling)
       - [Profile editor](FileOptionsProfileEditor)
-        - [Default values](FileOptionsDefaultValues)
         - [Automatic game configuration](FileOptionsAutomaticConfiguration)
       - **External programs**
         - [DOSBox](FileOptionsDOSBox)
@@ -193,7 +192,6 @@
       - [Media preview](FileOptionsAppearanceScreenshots)
       - [Image scaling](FileOptionsImageScaling)
     - [Profile editor](FileOptionsProfileEditor)
-      - [Default values](FileOptionsDefaultValues)
     - **External programs**
       - [DOSBox](FileOptionsDOSBox)
         - [Global DOSBox settings](FileOptionsDOSBoxGeneral)

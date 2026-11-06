@@ -9,6 +9,9 @@ In this dropdown box you can select the keyboard layout you want to use in DOSBo
 - **Codepage**<br>
 In this dropdown box you can select the codepage you want to use in DOSBox. The codepage influences how characters are displayed on the DOSBox command line. If you select "default" the codepage defined for the chosen DOSBox installation (or if there is also "default" selected) in the current language file will be used. (The codepage chosen in this case will be shown in the information text below the dropdown box.)<br>
 **Attention:** Not all codepages are supported for all keyboard layouts. You can find a list of all possitible keyboard layout and codepage combinations [here](ProfileEditKeyboardList).
+
+- **Locale period**<br>Selects historic or modern locale tables. The language file also supplies a default country code when layout is default.
+
 - **Num lock status**, **Caps lock status** and **Scroll lock status**<br>
 Via this three boxes you can select the initial state of the three toggle keys num lock, caps lock and scroll lock. The option "Do not change" means DOSBox will use the state given by the Windows keyboard device driver as the initial state of the three virtual toggle keys.
 - **Use default DOSBox key mapping file**<br>

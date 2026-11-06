@@ -3,7 +3,7 @@
 On this page you can configurate some ScummVM specific settings. Depending on the game chosen on the [profile](ProfileEditProfile) page some settings may be disabled.
 
 - **Language**<br>
-If the game is multilingual you can choose the game language you want to use from this dropdown box. If you choose "default" no language information will be given to ScummVM. (This option will be visible in the dropdown list if there are no language data for the chosen game in the DFendX ScummVM games languages list.) By choosing "user defined" you can enter any language even so it is not on the list of supported languages. You can also edit the list of supported language directly on the [default values](FileOptionsDefaultValues) page of the [program options](FileOptions) dialog.
+If the game is multilingual you can choose the game language you want to use from this dropdown box. If you choose "default" no language information will be given to ScummVM. (This option will be visible in the dropdown list if there are no language data for the chosen game in the DFendX ScummVM games languages list.) By choosing "user defined" you can enter any language even so it is not on the list of supported languages.
 - **Autosave interval**<br>
 In this box you can select the number of seconds between autosaving.
 - **Text speed**<br>

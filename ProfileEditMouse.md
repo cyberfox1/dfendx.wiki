@@ -6,6 +6,8 @@ On this page you can setup the virtual mouse DOSBox should emulate.
 
 - **Mouse sensitivity**<br>By changing this value to can setup the mouse sensitivity. A higher value means the mouse will move faster and a lower values will make it move slower.
 
+- **Disable Mouse Axis**<br>Turns off mouse movement on the X axis, the Y axis, or neither (**Off**).
+
 - **Force 2-button mouse mode** **(*)**<br>DOSBox emulates a virtual 3-button mouse. For most games this works very well but some games need a 2-button mouse. This the mouse moves very strange and cannot be conntrolled in the game, you should try this option.
 
 - **Swap mouse buttons** **(*)**<br>By activating this option you can swap the left and the right mouse button inside DOSBox.

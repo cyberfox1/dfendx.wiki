@@ -37,7 +37,6 @@ The mode can be changed by the "Mode" dropdown list at the bottom of the program
 
 - [Profile editor](FileOptionsProfileEditor) **(*)**
 
-  - [Default values](FileOptionsDefaultValues) **(*)**
   - [Automatic game configuration](FileOptionsAutomaticConfiguration) **(*)**
 
 - External programs
