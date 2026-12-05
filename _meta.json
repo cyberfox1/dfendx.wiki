@@ -1811,6 +1811,26 @@
     "source": "ProfileEditSoundMIDI.html",
     "page": "ProfileEditSoundMIDI"
   },
+  "ProfileEditImageQuality.md": {
+    "title": "Profile editor | Image Quality",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Image Quality",
+      "CRT",
+      "Shader",
+      "Composite",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Image Quality"
+    ],
+    "source": "ProfileEditImageQuality.html",
+    "page": "ProfileEditImageQuality"
+  },
   "ProfileEditVideo.md": {
     "title": "Profile editor | Video",
     "keywords": [

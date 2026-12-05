@@ -12,6 +12,8 @@ On this page you can setup the virtual serial ports DOSBox should offer to the g
 
 - **Direct serial**<br>This option will connect the selected virtual serial port inside DOSBox with a real real serial port of the real computer.
 
+## Additional options
+
 - **UART**<br>Selects the emulated serial UART chip type.
 
 - **Telnet**<br>Enables Telnet protocol handling on outgoing modem TCP connections.
