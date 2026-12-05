@@ -4,13 +4,13 @@ On this page you can setup how DOSBox should emulate the CPU for the game you wa
 
 - **Emulation core**<br>In this box you can choose the emulation core you want to use.
 
-  - **Auto:** DOSBox will choose the core type automatically.
+    - **Auto:** DOSBox will choose the core type automatically.
 
-  - **Normal:** DOSBox will execute the game instructions on a virtual CPU step by step. All games should run with this core type but this type will bring a big slow down of the emulation.
+    - **Normal:** DOSBox will execute the game instructions on a virtual CPU step by step. All games should run with this core type but this type will bring a big slow down of the emulation.
 
-  - **Dynamic:** DOSBox will try to execute the game instructions directly on the real CPU. This emulation type is very fast but can have problems with some games. Unless you do not experience any problems with a game you should use this emulation type.
+    - **Dynamic:** DOSBox will try to execute the game instructions directly on the real CPU. This emulation type is very fast but can have problems with some games. Unless you do not experience any problems with a game you should use this emulation type.
 
-  - **Simple:** DOSBox will run the game on a virtual CPU core just like "Normal", but the CPU emulation is much more simple (and therefore faster).
+    - **Simple:** DOSBox will run the game on a virtual CPU core just like "Normal", but the CPU emulation is much more simple (and therefore faster).
 
 - **CPU cycles**<br>In this box you can enter the amount of instructions DOSBox shall try to emulate each millisecond. Setting this value to "**Max**" will make DOSBox automatically run as many cycles as possible. Setting it to "**Auto**" will make DOSBox try to automatically detect the needed number of cycles and will switch to "Max" if appropriate.
 
