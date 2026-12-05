@@ -8,7 +8,7 @@ The program and the DOSBox language will initially be chosen from the setup prog
 
 ## DOSBox installation to be used by default
 
-In diesem Feld kï¿½nnen Sie angeben, welche DOSBox-Installation standardmï¿½ï¿½ig zum Aufruf der DOS-Spiele verwendet werden soll. Sofern Sie bei der Installation von DFendX die Option, DOSBox mit zu installieren, nicht explizit abgewï¿½hlt haben, kï¿½nnen Sie die Einstellung "Mit DFendX installierte Version" beibehalten. Unabhï¿½ngig von der hier gewï¿½hlten Standard-Installation kï¿½nnen Sie spï¿½ter jedem Profil auch eine individuelle DOSBox-Version zuweisen.
+In this field you can specify which DOSBox installation should be used by default to run DOS games. Unless you explicitly deselected the option to install DOSBox when installing DFendX, you can keep the setting "Version installed with DFendX". Regardless of the default installation chosen here, you can also assign an individual DOSBox version to each profile later.
 
 ## Automatically check for updates
 
