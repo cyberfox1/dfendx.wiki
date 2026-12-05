@@ -24,6 +24,12 @@ On this page you can setup how DOSBox should emulate the CPU for the game you wa
 
 - **Enable SSE2**<br>Reports and allows SSE2 on Pentium III and experimental CPU types.
 
+- **FPU type**<br>Selects the floating-point unit emulation precision mode.
+
+- **BIOS POST**<br>Selects whether a BIOS power-on self test runs before DOS starts.
+
+- **Target FPS**<br>Sets a target frame rate when **CPU cycles** is set to Auto.
+
 The option marked with **(*)** is only visible if the corresponding DOSBox Advanced Features is enabled on the [DOSBox Advanced Features](FileOptionsDOSBoxCVSFeatures) page of the [program options](FileOptionsDOSBox) dialog. The official DOSBox 0.72 build delivered with DFendX does not support is special setting.
 
 **See also:**

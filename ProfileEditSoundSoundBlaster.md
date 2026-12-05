@@ -22,6 +22,8 @@ The type list depends on the DOSBox installation selected for the profile. Extra
 
 - **Activate Goldplay**<br>Enables Goldplay DMA playback emulation.
 
+- **AdLib Gold Surround**<br>Enables the AdLib Gold surround module when the OPL mode is set to AdLib Gold.
+
 - **Filter**<br>Sound Blaster output filter.
 
 - **Filter always on**<br>Keeps the filter applied even when the game does not request it.

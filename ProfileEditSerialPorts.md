@@ -13,6 +13,10 @@ Activating this option will emulate a virtual nullmodem cable connected to the s
 - **Direct serial**<br>
 This option will connect the selected virtual serial port inside DOSBox with a real real serial port of the real computer.
 
+- **UART**<br>Selects the emulated serial UART chip type.
+
+- **Telnet**<br>Enables Telnet protocol handling on outgoing modem TCP connections.
+
 **See also:**
 
 [Profile editor dialog](ProfileEdit)

@@ -14,6 +14,7 @@ Because the profile editor is used to configurate DOSBox, ScummVM and Windows ga
   - [Helper programs](ProfileEditHelperPrograms) (D, S, **W**)
 
 - [DOSBox settings](ProfileEditDOSBox) (D)
+- [Misc Settings](ProfileEditMiscSettings) (D)
 - [ScummVM settings](ProfileEditScummVM) (S)
 - [Hardware](ProfileEditHardware) (D, S)
 
@@ -22,7 +23,7 @@ Because the profile editor is used to configurate DOSBox, ScummVM and Windows ga
   - [Graphics](ProfileEditGraphics) (D, S)
   - [Image Quality](ProfileEditImageQuality) (D)
   - [Video](ProfileEditVideo) (D)
-  - [Glide](ProfileEditGlide) (D)
+  - [Glide/3D](ProfileEditGlide) (D)
   - [Keyboard](ProfileEditKeyboard) (D)
   - [Mouse](ProfileEditMouse) (D)
   - [Sound](ProfileEditSound) (D, S)
@@ -40,6 +41,7 @@ Because the profile editor is used to configurate DOSBox, ScummVM and Windows ga
   - [Printer](ProfileEditPrinter) (D)
 
 - [DOS environment](ProfileEditDOSEnvironment) (D)
+- [Windows settings](ProfileEditWindowsSettings) (D)
 - [Starting](ProfileEditStarting) (D)
 
 To add ScummVM based profiles you will first need to install ScummVM and configurate it on the [ScummVM](FileOptionsScummVM) page of the [program options](FileOptions) dialog.

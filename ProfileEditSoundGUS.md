@@ -20,6 +20,8 @@ To use the Gravis Ultra Sound support inside DOSBox you will need some external 
 
 - **Use mixer**<br>Turns the GUS mixer on or off.
 
+- **GUS Drive**<br>Selects the virtual drive letter used for the built-in Gravis UltraSound patch set, or disables it.
+
 **See also:**
 
 [Profile editor dialog](ProfileEdit)

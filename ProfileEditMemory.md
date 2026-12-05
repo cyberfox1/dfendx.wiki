@@ -10,6 +10,9 @@ By activating this checkbox you activate the XMS support inside DOSBox. If the g
 By activating this checkbox you activate the EMS support inside DOSBox. If the game you want to run wants to use EMS memory, all you have to do is activating this checkbox. (There is no need to install a separate memory manager like EMM386 etc.) You should always keep this option activated unless the game you want to run has problems when EMS memory is activated.
 - **Use UMB memory**<br>
 By activating this checkbox you activate the UMB support inside DOSBox. If the game you want to run wants to use UMB memory, all you have to do is activating this checkbox. (There is no need to install a separate memory manager like EMM386 etc.) You should always keep this option activated unless the game you want to run has problems when UMB memory is activated.
+
+- **Use DPMI**<br>Turns the built-in DPMI host for DOS extenders on or off.
+
 - **Use Loadfix**<br>
 If you have problems running some game you can try to activate this option. It will reduce the amount of memory available to programs running in DOSBox because some games have problems if there is too much available memory.
 - **Use DOS32A extender** **(*)**<br>

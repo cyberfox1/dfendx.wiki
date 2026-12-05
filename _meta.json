@@ -1829,6 +1829,66 @@
     "source": "ProfileEditVideo.html",
     "page": "ProfileEditVideo"
   },
+  "ProfileEditGlide.md": {
+    "title": "Profile editor | Glide/3D",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Glide",
+      "Glide/3D",
+      "Voodoo",
+      "PowerVR",
+      "Verite",
+      "ToadForce",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Glide/3D"
+    ],
+    "source": "ProfileEditGlide.html",
+    "page": "ProfileEditGlide"
+  },
+  "ProfileEditMiscSettings.md": {
+    "title": "Profile editor | Misc Settings",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Misc Settings",
+      "Game Fixes",
+      "Rewind",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Misc Settings"
+    ],
+    "source": "ProfileEditMiscSettings.html",
+    "page": "ProfileEditMiscSettings"
+  },
+  "ProfileEditWindowsSettings.md": {
+    "title": "Profile editor | Windows settings",
+    "keywords": [
+      "Menu",
+      "Profile",
+      "Edit",
+      "Windows settings",
+      "Windows",
+      "Win32",
+      "Edit profile"
+    ],
+    "menu": [
+      "Profile",
+      "Edit",
+      "Windows settings"
+    ],
+    "source": "ProfileEditWindowsSettings.html",
+    "page": "ProfileEditWindowsSettings"
+  },
   "ProfileEditSoundSoundBlaster.md": {
     "title": "Profile editor | SoundBlaster",
     "keywords": [

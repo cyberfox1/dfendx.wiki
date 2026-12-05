@@ -30,7 +30,13 @@ On this page you can configurate the sound settings for DOSBox or ScummVM.
 
 - **Reverb**<br>Mixer reverb.
 
+- **Reverb Mix**<br>Dry/wet mix level for mixer reverb.
+
 - **Chorus**<br>Mixer chorus.
+
+- **Chorus Mix**<br>Dry/wet mix level for mixer chorus.
+
+- **Activate PIT Timer**<br>Starts PIT channel 2 with its gate enabled at startup for games that read it without initializing it first.
 
 - **Activate PS/1 audio**<br>Turns on IBM PS/1 audio emulation.
 
