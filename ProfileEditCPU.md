@@ -14,7 +14,7 @@ On this page you can setup how DOSBox should emulate the CPU for the game you wa
 
 - **CPU cycles**<br>In this box you can enter the amount of instructions DOSBox shall try to emulate each millisecond. Setting this value to "**Max**" will make DOSBox automatically run as many cycles as possible. Setting it to "**Auto**" will make DOSBox try to automatically detect the needed number of cycles and will switch to "Max" if appropriate.
 
-- **Increate CPU cycles**<br>In this box you can enter the amount of cycles DOSBox will increase the total number of cycles emulated per millisecond when pressing `Ctrl`+`F12` inside DOSBox.
+- **Increase CPU cycles**<br>In this box you can enter the amount of cycles DOSBox will increase the total number of cycles emulated per millisecond when pressing `Ctrl`+`F12` inside DOSBox.
 
 - **Decrease CPU cycles**<br>In this box you can enter the amount of cycles DOSBox will decrease the total number of cycles emulated per millisecond when pressing `Ctrl`+`F11` inside DOSBox.
 
