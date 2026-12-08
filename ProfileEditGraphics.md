@@ -8,6 +8,18 @@ On this page you can setup the virtual graphic card DOSBox or ScummVM should emu
 
 - **Fullscreen resolution**<br>In this dropdown box you can select the resolution you want to use if DOSBox is running in fullscreen mode. "Original" means using the resolution the game uses without scaling. In all other cases DOSBox is upscaling the game resolution to the chosen resolution.
 
+- **Window viewport**<br>Sets the maximum drawable viewport area for DOSBox Staging profiles. Depending on the selected mode, additional numeric fields appear beside this box:
+
+    - **off:** Leaves the viewport unset (uses Staging's default).
+
+    - **fit:** Fits the viewport into the available window or screen.
+
+    - **fixed:** Uses a fixed viewport size entered in **Width** and **Height** (in logical pixels, not larger than the desktop).
+
+    - **percent:** Sizes the viewport as a percentage of the desktop size entered in **Amount (%)** (1 to 100).
+
+    - **relative:** Scales a 4:3 viewport horizontally and vertically by the percentages entered in **Width (%)** and **Height (%)** (20 to 300).
+
 - **Start in fullscreen mode**<br>If this option is activated, DOSBox will start in fullscreen mode. Otherwise it will start in window mode.
 
 - **Use double buffering**<br>If this option is activated double buffering will be activated in fullscreen mode. Activation this option can cause or solve some graphic problems depending on your video driver, your operation system and the game you want to run.
