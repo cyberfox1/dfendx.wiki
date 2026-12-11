@@ -10,7 +10,7 @@ You can also let DFendX try to create the needed connections from physical folde
 
 - **Disable mounting of drives after DOSBox start**<br>If this secure mode is activated, you (or any program inside DOSBox) will not be able to mount any further drives as soon as DOSBox is started. Whis this option activated you can be sure even a virus will not be able to damage any data you have not explicitely mounted in this dialog.
 
-- **Speed**<br>Emulated disk speed for hard disk and floppy separately.
+- **Speed**<br>Emulated disk speed for hard disk, floppy, and CD-ROM drives separately.
 
 - **Noise**<br>Emulated disk noise for hard disk and floppy separately.
 

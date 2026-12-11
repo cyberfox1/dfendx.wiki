@@ -19,6 +19,10 @@ This page will only be visible if the printer emulation support is enabled on th
 
 - **Activate multipage printing**<br>(This option will only take effect if postscript output is selected.) If this option is deactivated each page the application inside DOSBox wants to print will be directed to an individual output file. By activating this option multiple pages can be directed to a single file. To quit printing to a file you will have to press `Ctrl`+`F2`.
 
+- **Printer device**<br>Selects a specific host printer to send print jobs to when **Output format** is set to printer. Leave empty to use the system default printer.
+
+- **Printer font directory**<br>Host folder containing custom TrueType font files used by the virtual printer.
+
 **See also:**
 
 [Profile editor dialog](ProfileEdit)
